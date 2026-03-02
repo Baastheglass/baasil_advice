@@ -7,6 +7,8 @@ export const dialogue = {
   
   responses: [
     "This sounds like a job for a paratha.",
-    "You bore me. Go away."
+    "You bore me. Go away.",
+    "Are you sure you're not just gassy?",
+    "How about a cheese slice?"
   ]
 };
