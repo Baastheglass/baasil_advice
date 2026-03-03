@@ -1,8 +1,19 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { dialogue } from './dialogue'
 
 function App() {
   const [userInput, setUserInput] = useState('')
-  const [advice, setAdvice] = useState('Hello! Share your woes with me...')
+  const [currentDialogue, setCurrentDialogue] = useState({ text: '', image: 'happy_stare.png' })
+
+  // Get random item from array
+  const getRandomItem = (array) => {
+    return array[Math.floor(Math.random() * array.length)]
+  }
+
+  // Set random greeting on page load
+  useEffect(() => {
+    setCurrentDialogue(getRandomItem(dialogue.greetings))
+  }, [])
 
   const handleInputChange = (e) => {
     setUserInput(e.target.value)
@@ -10,8 +21,7 @@ function App() {
 
   const handleSubmit = () => {
     if (userInput.trim()) {
-      // You can add your advice logic here
-      setAdvice(`Hmm, let me think about "${userInput}"...`)
+      setCurrentDialogue(getRandomItem(dialogue.responses))
       setUserInput('')
     }
   }
@@ -19,9 +29,9 @@ function App() {
   return (
     <div className="app-container">
       <div className="avatar-section">
-        <img src="./happy_stare.png" alt="Baasil" className="avatar" />
+        <img src={`./${currentDialogue.image}`} alt="Baasil" className="avatar" />
         <div className="thought-bubble">
-          <p>{advice}</p>
+          <p>{currentDialogue.text}</p>
         </div>
       </div>
       <div className="input-section">
