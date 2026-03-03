@@ -4,6 +4,7 @@ import { dialogue } from './dialogue'
 function App() {
   const [userInput, setUserInput] = useState('')
   const [currentDialogue, setCurrentDialogue] = useState({ text: '', image: 'happy_stare.png' })
+  const [isThinking, setIsThinking] = useState(false)
 
   // Get random item from array
   const getRandomItem = (array) => {
@@ -21,8 +22,15 @@ function App() {
 
   const handleSubmit = () => {
     if (userInput.trim()) {
-      setCurrentDialogue(getRandomItem(dialogue.responses))
+      setIsThinking(true)
+      setCurrentDialogue({ text: 'Hmm, let me think...', image: 'thinking_hard.png' })
       setUserInput('')
+      
+      // Show response after 1.5 seconds
+      setTimeout(() => {
+        setCurrentDialogue(getRandomItem(dialogue.responses))
+        setIsThinking(false)
+      }, 1500)
     }
   }
 

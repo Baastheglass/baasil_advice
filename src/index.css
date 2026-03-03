@@ -39,10 +39,13 @@ h1 {
 }
 
 .avatar {
-  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
   transition: transform 0.3s ease;
   max-width: 300px;
   height: auto;
+  display: block;
+  border: none;
+  outline: none;
+  z-index: 1;
 }
 
 .avatar:hover {
