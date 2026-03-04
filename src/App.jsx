@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import { Preferences } from '@capacitor/preferences'
 import { dialogue } from './dialogue'
 
 function App() {
@@ -14,21 +15,27 @@ function App() {
     return array[Math.floor(Math.random() * array.length)]
   }
 
-  // Set random greeting on page load or retrieve from sessionStorage
+  // Set random greeting on page load or retrieve from Preferences
   useEffect(() => {
-    const storedGreeting = sessionStorage.getItem('baasil_greeting')
-    if (storedGreeting) {
-      const greeting = JSON.parse(storedGreeting)
-      setCurrentDialogue(greeting)
-      setFullText(greeting.text)
-      setDisplayedText(greeting.text)
-    } else {
-      const randomGreeting = getRandomItem(dialogue.greetings)
-      setCurrentDialogue(randomGreeting)
-      setFullText(randomGreeting.text)
-      setDisplayedText(randomGreeting.text)
-      sessionStorage.setItem('baasil_greeting', JSON.stringify(randomGreeting))
+    const loadGreeting = async () => {
+      const { value } = await Preferences.get({ key: 'baasil_greeting' })
+      if (value) {
+        const greeting = JSON.parse(value)
+        setCurrentDialogue(greeting)
+        setFullText(greeting.text)
+        setDisplayedText(greeting.text)
+      } else {
+        const randomGreeting = getRandomItem(dialogue.greetings)
+        setCurrentDialogue(randomGreeting)
+        setFullText(randomGreeting.text)
+        setDisplayedText(randomGreeting.text)
+        await Preferences.set({
+          key: 'baasil_greeting',
+          value: JSON.stringify(randomGreeting)
+        })
+      }
     }
+    loadGreeting()
   }, [])
 
   // Streaming text effect
