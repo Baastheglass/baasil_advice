@@ -40,7 +40,7 @@ export const dialogue = {
       image: "wink.png"
     },
     {
-      text: "How about a cheese slice?",
+      text: "How about a Gol Gappa?",
       image: "laughing.png"
     },
     {
