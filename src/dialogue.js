@@ -6,11 +6,19 @@ export const dialogue = {
     },
     {
       text: "What Cheer? If you are sad, I will buy you beer!",
-      image: "flirting.png"
+      image: "laughing.png"
     },
     {
       text: "I quite like trains.",
       image: "thinking.png"
+    },
+    {
+      text: "There are 7 octillion atoms in the human body, somehow I happen to like all 7 octillion of yours.",
+      image: "wink.png"
+    },
+    {
+      text: "Sometimes I really wish I had a middle name",
+      image: "tired.png"
     }
   ],
   
@@ -24,12 +32,68 @@ export const dialogue = {
       image: "annoyed.png"
     },
     {
-      text: "Are you sure you're not just gassy?",
-      image: "stare.png"
+      text: "Are you sure you're not just gassy? I mean all stars are gas giants after all.",
+      image: "wink.png"
     },
     {
       text: "How about a cheese slice?",
       image: "laughing.png"
+    },
+    {
+      text: "Can I interest you in a pet turtle?",
+      image: "happy_stare.png"
+    },
+    {
+      text: "Okay but have you tried violence?",
+      image: "annoyed.png"
+    },
+    {
+      text: "Youre so hot I'm dehydrating...",
+      image: "flirting.png"
+    },
+    {
+      text: "Have you even emptied your bowels? Perhaps doing that will give you ideas.",
+      image: "annoyed.png"
+    },
+    {
+      text: "I'm not answering you until you buy me sushi",
+      image: "annoyed.png"
+    },
+    {
+      text: "Jao chale jao yahaan se. Kaam karo. Shaabash",
+      image: "annoyed.png"
+    },
+    {
+      text: "You cute honey I'm sorry that's all I can think of right now",
+      image: "flirting.png"
+    },
+    {
+      text: "Forget your woes here's a really cool fact! Historically, whale vomit has been used for flavoring in icecream. Still like icecream?",
+      image: "wink.png"
+    },
+    {
+      text: "There happen to be no atheists in foxholes.",
+      image: "stare.png"
+    },
+    {
+      text: "I'm gonna be honest, you're far more awesome than you give yourself credit for.",
+      image: "happy_stare.png"
+    },
+    {
+      text: "Your gyatt is ohioly skibidi",
+      image: "wink.png"
+    },
+    {
+      text: "Your gyatt is ohioly skibidi",
+      image: "wink.png"
+    },
+    {
+      text: "Okay don't tell anyone but I'm fairly certain I'm in love with you",
+      image: "flirting.png"
+    },
+    {
+      text: "I'm Spidermannn",
+      image: "wink.png"
     }
   ]
 };
