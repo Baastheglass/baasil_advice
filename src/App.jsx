@@ -14,9 +14,9 @@ function App() {
     return array[Math.floor(Math.random() * array.length)]
   }
 
-  // Set random greeting on page load or retrieve from localStorage
+  // Set random greeting on page load or retrieve from sessionStorage
   useEffect(() => {
-    const storedGreeting = localStorage.getItem('baasil_greeting')
+    const storedGreeting = sessionStorage.getItem('baasil_greeting')
     if (storedGreeting) {
       const greeting = JSON.parse(storedGreeting)
       setCurrentDialogue(greeting)
@@ -27,7 +27,7 @@ function App() {
       setCurrentDialogue(randomGreeting)
       setFullText(randomGreeting.text)
       setDisplayedText(randomGreeting.text)
-      localStorage.setItem('baasil_greeting', JSON.stringify(randomGreeting))
+      sessionStorage.setItem('baasil_greeting', JSON.stringify(randomGreeting))
     }
   }, [])
 

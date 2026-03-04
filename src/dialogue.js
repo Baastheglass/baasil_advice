@@ -19,6 +19,10 @@ export const dialogue = {
     {
       text: "Sometimes I really wish I had a middle name",
       image: "tired.png"
+    },
+    {
+      text: "Aaj potty ki?",
+      image: "stare.png"
     }
   ],
   
@@ -94,6 +98,22 @@ export const dialogue = {
     {
       text: "I'm Spidermannn",
       image: "wink.png"
+    },
+    {
+      text: "Agar koi tang kare usse bolo mein uss ke mun mein potty kardunga",
+      image: "annoyed.png"
+    },
+    {
+      text: "Peepee Poopoo",
+      image: "wink.png"
+    },
+    {
+      text: "BABY YOURE A FIIIIIREEEWOOOORKKKKK! GO AND SHOW THEM WHAAAAATTT YOU'RE WORTHHHHHH!",
+      image: "laughing.png"
+    },
+    {
+      text: "Tatti meri pyaari tatti",
+      image: "flirting.png"
     }
   ]
 };

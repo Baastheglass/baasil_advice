@@ -337,7 +337,27 @@ button:focus-visible {
   }
   
   .avatar-section {
-    flex-direction: column;
+    flex-direction: column-reverse;
+  }
+  
+  /* Adjust thought bubble arrow for mobile */
+  .thought-bubble::before {
+    left: 50%;
+    top: auto;
+    bottom: -20px;
+    transform: translateX(-50%);
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 20px solid white;
+    border-bottom: none;
+  }
+  
+  .thought-bubble::after {
+    left: 50%;
+    top: auto;
+    bottom: -40px;
+    transform: translateX(-50%);
+    box-shadow: 0px 15px 0 -5px white;
   }
   
   h1 {
