@@ -23,6 +23,10 @@ export const dialogue = {
     {
       text: "Aaj potty ki?",
       image: "stare.png"
+    },
+    {
+      text: "Hello wumpus!",
+      image: "happy_stare.png"
     }
   ],
   
@@ -100,7 +104,7 @@ export const dialogue = {
       image: "wink.png"
     },
     {
-      text: "Agar koi tang kare usse bolo mein uss ke mun mein potty kardunga",
+      text: "Agar koi flash karde tou usse bolo mein uss ke mun mein potty kardunga",
       image: "annoyed.png"
     },
     {
@@ -114,6 +118,38 @@ export const dialogue = {
     {
       text: "Tatti meri pyaari tatti",
       image: "flirting.png"
+    },
+    {
+      text: "Okay but have I told you that I would totally eat rice for you?",
+      image: "wink.png"
+    },
+    {
+      text: "Aaj bohot ziada pottiyan karli hain, baad mein puchna",
+      image: "tired.png"
+    },
+    {
+      text: "There there, come here and let me burp you",
+      image: "flirting.png"
+    },
+    {
+      text: "You are the DJ wala babu that drives the rhythm of my heart",
+      image: "flirting.png"
+    },
+    {
+      text: "Potty and Pishaab ka aap se nahin lun ga hisaab, use my sanitary facilities as much as you wish",
+      image: "wink.png"
+    },
+    {
+      text: "Potty and Pishaab ka aap se nahin lun ga hisaab, use my sanitary facilities as much as you wish",
+      image: "wink.png"
+    },
+    {
+      text: "WEEWOO WEEWOO! I AM HERE TO ARREST YOU FOR BEING TOO HOT!",
+      image: "wink.png"
+    },
+    {
+      text: "Ching chong ling long I am chinese",
+      image: "happy_stare.png"
     }
   ]
 };
