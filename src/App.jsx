@@ -15,27 +15,12 @@ function App() {
     return array[Math.floor(Math.random() * array.length)]
   }
 
-  // Set random greeting on page load or retrieve from Preferences
+  // Set random greeting on page load
   useEffect(() => {
-    const loadGreeting = async () => {
-      const { value } = await Preferences.get({ key: 'baasil_greeting' })
-      if (value) {
-        const greeting = JSON.parse(value)
-        setCurrentDialogue(greeting)
-        setFullText(greeting.text)
-        setDisplayedText(greeting.text)
-      } else {
-        const randomGreeting = getRandomItem(dialogue.greetings)
-        setCurrentDialogue(randomGreeting)
-        setFullText(randomGreeting.text)
-        setDisplayedText(randomGreeting.text)
-        await Preferences.set({
-          key: 'baasil_greeting',
-          value: JSON.stringify(randomGreeting)
-        })
-      }
-    }
-    loadGreeting()
+    const randomGreeting = getRandomItem(dialogue.greetings)
+    setCurrentDialogue(randomGreeting)
+    setFullText(randomGreeting.text)
+    setDisplayedText(randomGreeting.text)
   }, [])
 
   // Streaming text effect
